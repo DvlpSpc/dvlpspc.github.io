@@ -2,6 +2,11 @@
 layout: default
 ---
 
+## December 2026
+
+Progress updates from our Fall 2025 grant-funded projects are now available! [Explore the latest project updates.](/grants/2025/updates/)
+
+
 ## November 11, 2025
 
 DevelopSpace Initiative, Inc. is pleased to announce the recipients of our [Fall

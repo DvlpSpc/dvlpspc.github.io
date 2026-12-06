@@ -7,13 +7,11 @@ permalink: grants/
 * This will become a table of contents (this text will be scrapped).
 {:toc}
 
-**DevelopSpace recently selected 14 projects for funding in our first round of grants!**
-You can read more about the selections on our [announcement page](/grants/2025/).
+**DevelopSpace selected 14 projects for funding in its inaugural grant round in November 2025.** Learn more about the selected projects on our [grant award announcement page](/grants/2025/) and explore their progress through our [project updates](/grants/2025/updates/).
 
 # Overview
 
-DevelopSpace is initiating a grants program to support projects working in relevant science
-and engineering areas that share their results and methods in an open manner.
+DevelopSpace's grants program supports projects working in relevant science and engineering areas that share their results and methods in an open manner.
 
 We intend to request grant applications on a periodic basis, with funding opportunities
 two to three times per year. You can sign up to receive updates on our grant program and
