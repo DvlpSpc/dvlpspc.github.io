@@ -2,6 +2,10 @@
 layout: default
 ---
 
+## December 2026
+
+Our [2026 Grants Update](/grants/2026/) is now available! Explore the progress, accomplishments, and open-source resources from projects supported through DevelopSpace's grants program since its launch in 2025.
+
 ## November 11, 2025
 
 DevelopSpace Initiative, Inc. is pleased to announce the recipients of our [Fall

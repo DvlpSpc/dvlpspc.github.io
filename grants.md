@@ -7,17 +7,13 @@ permalink: grants/
 * This will become a table of contents (this text will be scrapped).
 {:toc}
 
-**DevelopSpace recently selected 14 projects for funding in our first round of grants!**
-You can read more about the selections on our [announcement page](/grants/2025/).
+**DevelopSpace's 2026 Grants Update is now available!** Since launching our grants program in 2025, DevelopSpace has provided funding to 15 projects. Explore their progress and accomplishments in our [2026 Grants Update](/grants/2026/) and learn more about the projects selected in our [original 2025 grant award announcement](/grants/2025/).
 
 # Overview
 
-DevelopSpace is initiating a grants program to support projects working in relevant science
-and engineering areas that share their results and methods in an open manner.
+DevelopSpace's grants program supports projects working in relevant science and engineering areas that share their results and methods in an open manner.
 
-We intend to request grant applications on a periodic basis, with funding opportunities
-two to three times per year. You can sign up to receive updates on our grant program and
-DevelopSpace more generally through the link at the bottom of this page.
+We intend to request grant applications on a periodic basis and are currently planning our 2027 grants call. Please subscribe to our [mailing list](/subscribe/) to receive information when the next funding round opens, along with other updates from DevelopSpace.
 
 The below information provided the basis for our 2025 grants call, which led
 to the submission of a number high-quality proposals, and the [selection of projects](/grants/2025/) for funding.
@@ -97,9 +93,7 @@ Proposals are encouraged globally, although US Government regulations may limit 
 entities can be supported. Support for non-US entities may require additional
 time to coordinate transfer of funds if selected.
 
-The [grant application](https://forms.gle/4JMaX9CS843FJmEZ7) is available through Google Forms;
-a Google account is not required in order to apply. Please reach out to us via email at
-[info@developspace.org](mailto:info@developspace.org) for any questions throughout the process.
+Grant applications are not currently open. Application details will be made available when our 2027 grants call opens. In the meantime, please reach out to us via email at [info@developspace.org](mailto:info@developspace.org) with any questions.
 
 _All aspects of the process used and the decisions made in the awarding of grants shall
 be within the sole, exclusive, and absolute discretion of DevelopSpace Initiative, Inc._
