@@ -3,10 +3,7 @@ layout: default
 #title: DevelopSpace
 ---
 
-**DevelopSpace is pleased to announce the selection of our first round of grant recipients!**
-You can read about the selections on our [announcement page](/grants/2025/). Thank you to
-all our [donors](/donate/) for helping make this possible! Please sign up to our [mailing list](/subscribe/) for
-information on future grant opportunities.
+Please see our recently posted [2026 Grants Update](/grants/2026/), with information on the latest status of the projects we have been supporting. Thank you to all of our [donors](/donate/) for helping make this possible! We are currently planning our 2027 grants call. Please sign up to our [mailing list](/subscribe/) to receive information when the next funding round opens.
 
 # Welcome
 

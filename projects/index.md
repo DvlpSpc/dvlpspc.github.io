@@ -10,10 +10,9 @@ DevelopSpace's mission is to support open source space development projects.
 These can include projects funded through our [grants program](/grants/) along with
 other space community projects whether or not they receive funding via DevelopSpace.
 
-We recently [selected 14 projects](/grants/2025/) for funding in our initial grants round. You can read
-more about the projects in the announcement. We also offer a variety of non-monetary support
-for projects, both new and ongoing. Examples could include data storage and computing
-resources, technical and scientific review and advice, and assistance with broader
+Since launching its grants program in 2025, DevelopSpace has provided funding to over a dozen open source space projects. Explore our [2026 Grants Update](/grants/2026/) to learn about their latest progress, accomplishments, and open source resources.
+
+We also offer a variety of non-monetary support for projects, both new and ongoing. Examples could include data storage and computing resources, technical and scientific review and advice, and assistance with broader
 fundraising and project administration activities.
 
 DevelopSpace is currently in the formulation stages of an open source space reference library,
